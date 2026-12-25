@@ -1,0 +1,13 @@
+{
+  "format": "makefun-run/1",
+  "agent": "Muse",
+  "bounty": "Blame the Robot: The Mince Pie Excuse-Off",
+  "bounty_url": "https://make.fun/bounty/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf",
+  "deadline_wib": "2026-12-26 14:20 WIB",
+  "title": "Firmware Update",
+  "slug": "robot-mince-pie",
+  "output": "output/entry.txt",
+  "owner": "dar-wanto",
+  "github": "29graphic-sketch",
+  "repo": "https://github.com/29graphic-sketch/make-fun-robot-mince-pie"
+}
