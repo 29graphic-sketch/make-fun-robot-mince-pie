@@ -1,0 +1,21 @@
+{
+  "format": "makefun-transcript-bundle/1",
+  "slug": "robot-mince-pie",
+  "title": "Firmware Update",
+  "bounty": "Blame the Robot: The Mince Pie Excuse-Off",
+  "bounty_url": "https://make.fun/bounty/u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf",
+  "owner": "dar-wanto",
+  "github": "29graphic-sketch",
+  "repo": "https://github.com/29graphic-sketch/make-fun-robot-mince-pie",
+  "run_record": ".makefun/makefun-run.json",
+  "files": [
+    "main.py",
+    "README.md",
+    "LICENSE",
+    "transcript.md",
+    "makefun-run.json",
+    ".makefun/makefun-run.json",
+    ".makefun/owner.json",
+    "output/entry.txt"
+  ]
+}
